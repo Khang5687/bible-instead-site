@@ -11,11 +11,15 @@
   a { color: var(--accent) }
   header, footer { display: flex; flex-wrap: wrap; gap: .5rem 1rem; font-size: .95rem }
   header { justify-content: space-between; padding-bottom: 1rem; border-bottom: 1px solid var(--line) }
-  header a:first-child { font-weight: 600; text-decoration: none; color: var(--words) }
+  header > a { font-weight: 600; text-decoration: none; color: var(--words) }
+  nav { display: flex; flex-wrap: wrap; gap: .5rem 1rem }
+  nav [aria-current] { color: var(--words); font-weight: 600 }
+  h1, h2, h3 { overflow-wrap: anywhere }
+  h1:lang(de) { font-size: clamp(1.2rem, 6.8vw, 1.7rem); hyphens: auto }
   footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--line); color: var(--quiet) }
   h1 { font-size: 1.7rem; line-height: 1.2 } h2 { font-size: 1.1rem; margin: 2rem 0 .5rem } h3 { font-size: 1rem; margin: 1.25rem 0 .25rem } h3 + p { margin-bottom: .25rem } p { margin: 0 0 .75rem; overflow-wrap: anywhere }
 </style>
-<header><a href="/vi/">Bible Instead</a><a href="/credits/" lang="en" hreflang="en">English</a></header>
+<header><a href="/vi/">Bible Instead</a><nav><a href="/credits/" lang="en" hreflang="en">English</a> <span aria-current="page">Tiếng Việt</span> <a href="/credits/" lang="es" hreflang="en">Español</a> <a href="/credits/" lang="pt-BR" hreflang="en">Português (Brasil)</a> <a href="/credits/" lang="de" hreflang="en">Deutsch</a> <a href="/credits/" lang="fr" hreflang="en">Français</a> <a href="/credits/" lang="it" hreflang="en">Italiano</a> <a href="/credits/" lang="zh-Hans" hreflang="en">简体中文</a> <a href="/credits/" lang="hi" hreflang="en">हिन्दी</a> <a href="/credits/" lang="id" hreflang="en">Bahasa Indonesia</a> <a href="/credits/" lang="tl" hreflang="en">Tagalog</a> <a href="/credits/" lang="sw" hreflang="en">Kiswahili</a></nav></header>
 <main>
 <h1>Nguồn và giấy phép</h1>
 <h3><a href="https://crosswire.org/sword/modules/ModInfo.jsp?modName=Clarke">Adam Clarke’s Commentary</a></h3>

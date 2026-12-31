@@ -11,11 +11,15 @@
   a { color: var(--accent) }
   header, footer { display: flex; flex-wrap: wrap; gap: .5rem 1rem; font-size: .95rem }
   header { justify-content: space-between; padding-bottom: 1rem; border-bottom: 1px solid var(--line) }
-  header a:first-child { font-weight: 600; text-decoration: none; color: var(--words) }
+  header > a { font-weight: 600; text-decoration: none; color: var(--words) }
+  nav { display: flex; flex-wrap: wrap; gap: .5rem 1rem }
+  nav [aria-current] { color: var(--words); font-weight: 600 }
+  h1, h2, h3 { overflow-wrap: anywhere }
+  h1:lang(de) { font-size: clamp(1.2rem, 6.8vw, 1.7rem); hyphens: auto }
   footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--line); color: var(--quiet) }
   h1 { font-size: 1.7rem; line-height: 1.2 } h2 { font-size: 1.1rem; margin: 2rem 0 .5rem } h3 { font-size: 1rem; margin: 1.25rem 0 .25rem } h3 + p { margin-bottom: .25rem } p { margin: 0 0 .75rem; overflow-wrap: anywhere }
 </style>
-<header><a href="/vi/">Bible Instead</a><a href="/delete-account/" lang="en" hreflang="en">English</a></header>
+<header><a href="/vi/">Bible Instead</a><nav><a href="/delete-account/" lang="en" hreflang="en">English</a> <span aria-current="page">Tiếng Việt</span> <a href="/es/delete-account/" lang="es" hreflang="es">Español</a> <a href="/pt/delete-account/" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a> <a href="/de/delete-account/" lang="de" hreflang="de">Deutsch</a> <a href="/fr/delete-account/" lang="fr" hreflang="fr">Français</a> <a href="/it/delete-account/" lang="it" hreflang="it">Italiano</a> <a href="/zh/delete-account/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a> <a href="/hi/delete-account/" lang="hi" hreflang="hi">हिन्दी</a> <a href="/id/delete-account/" lang="id" hreflang="id">Bahasa Indonesia</a> <a href="/tl/delete-account/" lang="tl" hreflang="tl">Tagalog</a> <a href="/sw/delete-account/" lang="sw" hreflang="sw">Kiswahili</a></nav></header>
 <main>
 <h1>Xóa tài khoản Bible Instead</h1>
 <h2>Trong ứng dụng</h2>
